@@ -46,12 +46,12 @@ class StoreFieldTests(unittest.TestCase):
         path = os.path.join(tmp, "extensions.json")
         X.save({"plugins": {"hello": {"enabled": True, "config": {}, "origin": "store", "version": "1.2"},
                             "x": {"enabled": False, "config": {}, "origin": "evil"}},
-                "store_url": "https://plugin.mandrusia.tech"}, path)
+                "store_url": "https://plugin.mandrusia.com"}, path)
         data = X.load(path)
         self.assertEqual(data["plugins"]["hello"]["origin"], "store")
         self.assertEqual(data["plugins"]["hello"]["version"], "1.2")
         self.assertNotIn("origin", data["plugins"]["x"])
-        self.assertEqual(data["store_url"], "https://plugin.mandrusia.tech")
+        self.assertEqual(data["store_url"], "https://plugin.mandrusia.com")
         X.save({"store_url": "javascript:alert(1)"}, path)
         self.assertEqual(X.load(path)["store_url"], "")
         json.load(open(path))                                 # still valid JSON on disk

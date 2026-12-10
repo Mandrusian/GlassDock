@@ -37,8 +37,8 @@ class StoreTests(unittest.TestCase):
             fh.write(text)
 
     def test_default_url_is_the_mandrusia_store(self):
-        self.assertEqual(PS.DEFAULT_URL, "https://plugin.mandrusia.tech")
-        self.assertEqual(PS.normalize_url(""), "https://plugin.mandrusia.tech/")
+        self.assertEqual(PS.DEFAULT_URL, "https://plugin.mandrusia.com")
+        self.assertEqual(PS.normalize_url(""), "https://plugin.mandrusia.com/")
 
     def test_rejects_non_http_schemes(self):
         for bad in ("file:///etc", "ftp://x/y", "javascript:alert(1)", "no-scheme"):

@@ -1,7 +1,7 @@
 """Plugin store client.
 
 The store is a plain static file directory (no server code), by default
-https://plugin.mandrusia.tech. Two layouts are understood:
+https://plugin.mandrusia.com. Two layouts are understood:
 
 * ``index.json`` -- ``{"plugins": [{"id", "name", "version", "description", "author",
   "file", "sha256", "permissions", "homepage"}]}`` (preferred; "file" is relative).
@@ -21,7 +21,7 @@ import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
-DEFAULT_URL = "https://plugin.mandrusia.tech"
+DEFAULT_URL = "https://plugin.mandrusia.com"
 MAX_INDEX_BYTES = 1024 * 1024
 MAX_PLUGIN_BYTES = 1024 * 1024
 TIMEOUT = 8
