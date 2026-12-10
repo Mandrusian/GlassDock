@@ -217,7 +217,7 @@ class PackagingIntegrationTests(unittest.TestCase):
         self.assertIn("PS.download(entry, target)", source)
         self.assertIn("Plugin store offline", source)
         store = (self.ROOT / "glassdock" / "plugin_store.py").read_text(encoding="utf-8")
-        self.assertIn('DEFAULT_URL = "https://plugin.mandrusia.tech"', store)
+        self.assertIn('DEFAULT_URL = "https://plugin.mandrusia.com"', store)
 
     def test_feature_preferences_open_focused_popups(self):
         source = (self.ROOT / "glassdock" / "extension_settings.py").read_text(encoding="utf-8")

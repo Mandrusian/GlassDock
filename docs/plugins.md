@@ -38,7 +38,7 @@ the error is shown on its card. Old-style `PLUGIN = Obj()` modules still load th
 
 ## The plugin store
 
-Default URL: `https://plugin.mandrusia.tech` (editable in the store window). It is a **plain static directory**:
+Default URL: `https://plugin.mandrusia.com` (editable in the store window). It is a **plain static directory**:
 
 ```
 index.json          optional, preferred
