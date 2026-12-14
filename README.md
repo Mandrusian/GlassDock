@@ -38,9 +38,9 @@ glassdock-ctl status
 
 ## Built-in widgets and extensions
 
-The normal dock supports clock, calendar, music controls, fan folders, notification/progress badges, icon overrides, and trusted Python plugins. Add regular dock items from **Settings → Launchers → Add other**. Advanced widgets, fan-folder configuration, native icon overrides, and plugin management are inside the collapsed **Advanced widgets, fan folders, icon overrides and plugins** expander at the bottom of the existing Launchers page—not in a separate sidebar page. Basic extension preferences are grouped within **Settings → Behavior**.
+The normal dock supports clock, calendar, music controls, fan folders, notification/progress badges, icon overrides, and trusted Python plugins. Add regular dock items from **Settings → Launchers → Add other**. Advanced widgets, fan-folder configuration, native icon overrides and plugin management live in the collapsed **Advanced widgets, fan folders, icon overrides and plugins** expander at the bottom of the Launchers page. They don't have their own sidebar page. Basic extension preferences are in **Settings → Behavior**.
 
-Music metadata calls run asynchronously and use MPRIS-compatible players. User plugins require explicit approval and execute with your account permissions; they are not sandboxed. Review the [advanced guide](README-advanced.md#widgets-and-extensions) before enabling any plugin.
+Music metadata calls run asynchronously and work with MPRIS-compatible players. User plugins need your explicit approval and run with your account's permissions. They are not sandboxed, so read the [advanced guide](README-advanced.md#widgets-and-extensions) before enabling any plugin.
 
 ## Manual installation
 
@@ -53,9 +53,9 @@ cd GlassDock
 
 ## Other links
 
-- [Advanced README](README-advanced.md) — setup, controls, configuration, autostart, updates, uninstalling, and troubleshooting.
-- [GlassIcon Studio](extras/GlassIcon/README.md) — companion icon tool.
-- [macOS preview](macos/README.md) — experimental PyObjC AppKit dock backend.
-- [X11 / Termux:X11 support](x11-support/README.md) — experimental lightweight EWMH X11 starter backend.
+- [Advanced README](README-advanced.md): setup, controls, configuration, autostart, updates, uninstalling, and troubleshooting.
+- [GlassIcon Studio](extras/GlassIcon/README.md): companion icon tool.
+- [macOS preview](macos/README.md): experimental PyObjC AppKit dock backend.
+- [X11 / Termux:X11 support](x11-support/README.md): experimental lightweight EWMH X11 starter backend.
 - [License](LICENSE)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
